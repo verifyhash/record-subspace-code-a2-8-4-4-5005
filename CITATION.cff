@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "New Constant-Dimension Subspace Code Lower Bound A_2(8, 4; 4) >= 5,005"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/verifyhash/record-subspace-code-a2-8-4-4-5005"
+doi: "10.5281/zenodo.25150216"

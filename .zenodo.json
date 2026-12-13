@@ -1,0 +1,29 @@
+{
+  "title": "New Constant-Dimension Subspace Code Lower Bound A_2(8, 4; 4) >= 5,005",
+  "upload_type": "software",
+  "description": "Explicit binary constant-dimension subspace code of 5,005 4-dimensional subspaces in F_2^8 with minimum subspace distance d_S = 4 (dim(U cap V) <= 2), improving the previously best-known lower bound A_2(8, 4; 4) >= 4,802 by +203 codewords, with independent Python and Magma verifiers.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": [
+    "subspace codes",
+    "constant-dimension codes",
+    "Grassmannian",
+    "finite geometry",
+    "network coding",
+    "Galois geometry"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-subspace-code-a2-8-4-4-5005/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

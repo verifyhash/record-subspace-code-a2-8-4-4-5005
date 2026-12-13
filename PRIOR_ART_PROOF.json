@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-13T09:47:38Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "A_2(8,4;4) >= 4802 (Kurz, 'Constructions and bounds for subspace codes', arXiv:2112.11766; the README attributes it to Zhou, Chen, Zhang, Shi, He, WASA 2021). Before that: 4801 (Braun, Östergård, Wassermann, Exp. Math. 27(2), 2018; Bayreuth tables). Upper bound 6477. No source from 2022–2026 with a bound above 4802 was found.",
+  "sources_checked": [
+    "https://subspacecodes.uni-bayreuth.de/news/ (Bayreuth subspace-code tables; A_2(8,4;4) >= 4801 added March 2017)",
+    "https://arxiv.org/pdf/2112.11766 (Kurz, Constructions and bounds for subspace codes: A_2(8,4;4) >= 4802, <= 6477)",
+    "https://arxiv.org/pdf/1804.02219 (Heinlein & Kurz, Binary Subspace Codes in Small Ambient Spaces: 4801 <= A_2(8,4;4) <= 6477)",
+    "https://arxiv.org/html/1705.03835 (Heinlein & Kurz, asymptotic bounds: A_2(8,4;4) >= 4801 > 4797)",
+    "https://arxiv.org/pdf/1601.02864 (Heinlein, Kiermaier, Kurz, Wassermann, Tables of subspace codes: 4797)",
+    "https://research.aalto.fi/en/publications/new-lower-bounds-for-binary-constant-dimension-subspace-codes/ (Braun, Östergård, Wassermann, Exp. Math. 2018: 4801)",
+    "https://link.springer.com/10.1007/978-3-030-85928-2_20 (Zhou et al., WASA 2021, LNCS 12937)",
+    "https://arxiv.org/pdf/1411.3601 (Subspace codes in PG(2n-1,q): (8,M,4;4)_q gives 4797 at q=2)",
+    "https://arxiv.org/pdf/2507.07842 (2025 generalized bilateral multilevel construction; reports no A_2(8,4;4) value above 4802)"
+  ]
+}

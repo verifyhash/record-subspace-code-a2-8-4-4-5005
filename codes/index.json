@@ -1,0 +1,52 @@
+{
+  "code_family": "constant-dimension-subspace-code",
+  "parameter_notation": "A_2(8, 4; 4)",
+  "q": 2,
+  "n": 8,
+  "d": 4,
+  "k": 4,
+  "cardinality": 5005,
+  "previous_best_lower_bound": 4802,
+  "improvement": 203,
+  "upper_bound": 6477,
+  "min_subspace_distance": 4,
+  "max_intersection_dim": 2,
+  "total_unordered_pairs": 12522510,
+  "distance_distribution": {
+    "0": 0,
+    "2": 0,
+    "4": 1374693,
+    "6": 6959110,
+    "8": 4188707
+  },
+  "grassmannian_G2_8_4_size": 200787,
+  "grassmannian_G2_8_3_size": 97155,
+  "unique_3_subspaces_covered": 75075,
+  "packing_density_3_subspaces": 0.772734,
+  "intersection_profile_S4": {
+    "0": 3210,
+    "1": 1125,
+    "2": 669,
+    "4": 1
+  },
+  "intersection_profile_A4": {
+    "0": 1471,
+    "1": 3375,
+    "2": 144,
+    "3": 15
+  },
+  "invariant_subcode_size": 4846,
+  "invariant_group": "(C_15 x C_15) : C_2",
+  "invariant_group_order": 450,
+  "invariant_orbit_counts": {
+    "1": 1,
+    "15": 3,
+    "75": 1,
+    "225": 5,
+    "450": 8
+  },
+  "residual_subcode_size": 159,
+  "strongly_maximal": true,
+  "min_external_conflicts": 2,
+  "code_file": "codes/a2_8_4_4_5005.txt"
+}
